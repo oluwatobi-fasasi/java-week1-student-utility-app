@@ -1,229 +1,177 @@
-<a name="readme-top"></a>
+# Java Student Utility App
 
-<div align="center">
+## 📖 Project Description
 
-<h3><b>Student Utility App</b></h3>
+A console-based Java application that demonstrates fundamental programming concepts through a menu-driven system. This application allows users to perform various operations including arithmetic calculations, number analysis, loops, and day-of-week display.
 
-</div>
+## 🛠 Built With
 
-<!-- TABLE OF CONTENTS -->
+- **Java** - Programming language
+- **Scanner Class** - For user input handling
+- **Git & GitHub** - Version control
 
-# 📗 Table of Contents
+## ✨ Key Features
 
-- [📖 About the Project](#about-project)
-    - [🛠 Built With](#built-with)
-        - [Tech Stack](#tech-stack)
-        - [Key Features](#key-features)
-       
-        - [🚀 Project Presentation](#project-presentation)
-- [💻 Getting Started](#getting-started)
-    - [Prerequisites](#prerequisites)
-    - [Setup](#setup)
-    - [Install](#install)
-    - [Usage](#usage)
-    - [Run tests](#run-tests)
-    - [Deployment](#deployment)
-- [👥 Authors](#authors)
-- [🔭 Future Features](#future-features)
-- [🤝 Contributing](#contributing)
-- [⭐️ Show your support](#support)
-- [🙏 Acknowledgements](#acknowledgements)
-- [❓ FAQ (OPTIONAL)](#faq)
-- [📝 Attribution](#attribution)
-- [📝 License](#license)
+The application provides the following functionality through an interactive menu:
 
-<!-- PROJECT DESCRIPTION -->
+1. **Add Two Numbers** - Performs arithmetic addition on two integers
+2. **Check EVEN or ODD** - Determines if a number is even or odd using ternary operator
+3. **Print Numbers from 1 to N** - Displays a sequence of numbers using a for loop
+4. **Display Day of the Week** - Shows the day name based on number input (1-7) using switch statement
+5. **Exit** - Terminates the application gracefully
 
-# 📖 Student Utility App <a name="about-project"></a>
+## 🎯 Learning Objectives
 
-Stay informed about the latest COVID-19 statistics with our COVID-19 Data App. Our user-friendly interface and interactive visuals provide real-time data on cases, recoveries, and fatalities. Filter and search for specific information, explore region-specific details, and make informed decisions based on accurate, reliable data sourced from trusted health organizations. Download the app today and stay connected to the latest COVID-19 updates to navigate these challenging times with confidence.
+This project demonstrates:
+- Variables and data types
+- Arithmetic and comparison operators
+- Ternary operator
+- Decision making (if/else statements)
+- Switch statements
+- For loops
+- Methods and method calls
+- User input with Scanner class
+- Code organization and commenting
 
-## 🛠 Built With <a name="built-with"></a>
-
-### Tech Stack <a name="tech-stack"></a>
-
-<details>
-  <summary>React</summary>
-  <ul>
-    <li><a href="https://react.dev/">React.js</a></li>
-  </ul>
-</details>
-
-<details>
-  <summary>Redux</summary>
-  <ul>
-    <li><a href="https://redux.js.org/">Redux-toolkit</a></li>
-  </ul>
-</details>
-
-<details>
-  <summary>Node js</summary>
-  <ul>
-    <li><a href="https://nodejs.org/en">Redux-toolkit</a></li>
-  </ul>
-</details>
-
-<details>
-  <summary>Axios</summary>
-  <ul>
-    <li><a href="https://axios-http.com/">Axios</a></li>
-  </ul>
-</details>
- <details>
-  <summary>React Testing Library</summary>
-  <ul>
-    <li><a href="https://testing-library.com/docs/react-testing-library/intro/">React Bootstrap</a></li>
-  </ul>
-</details>
-
-<!-- Features -->
-
-## 🛠 Key Features <a name="key-features"></a>
-
-### Features <a name="key-features"></a>
-
-**Home Page:Display report in Australia**
-<br />
-
-**Details Page:Display covid details**
-
-<p align="right">
-(<a href="#readme-top">back to top</a>)</p>
-
-
-
-## 🚀 Project Presentation <a name="project-presentation"></a>
-
-I will add video or slide here
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- GETTING STARTED -->
-
-## 💻 Getting Started <a name="getting-started"></a>
-
-To get a local copy up and running, follow these steps.
+## 💻 Getting Started
 
 ### Prerequisites
 
-In order to run this project you need:
+- Java Development Kit (JDK) 7 or higher
+- A text editor or IDE (VS Code, IntelliJ IDEA, Eclipse, etc.)
+- Command line/Terminal access
 
-### Setup
+### Setup & Installation
 
-Clone this repository to your desired folder:
-
-```sh
-cd my-folder
-git clone https://github.com/oluwatobi-fasasi/Australia-covid19-records.git
+1. Clone the repository:
+```bash
+git clone https://github.com/oluwatobi-fasasi/java-week1-student-utility-app.git
 ```
 
-### Install
-
-Install this project with:
-
-```sh
-  cd my-project
-  npm i
+2. Navigate to the project directory:
+```bash
+cd java-week1-student-utility-app
 ```
 
-### Usage
+### How to Run
 
-To run the project, execute the following command:
-
-```sh
-  npm start
+1. **Compile the program:**
+```bash
+javac StudentUtilityApp.java
 ```
 
-### Run tests
-
-To run tests, run the following command:
-
-```sh
-  npm test
+2. **Run the program:**
+```bash
+java StudentUtilityApp
 ```
 
-### Deployment
+3. Follow the on-screen menu prompts and enter your choice (1-5)
 
-You can deploy this project using:
+## 📸 Sample Output
 
-```sh
-    npm run build
+```
+===STUDENT UTILITY APP===
+1. Add two numbers
+2. Check if a number is EVEN or ODD
+3. Print numbers from 1 to N
+4. Display day of the week
+5. Exit
+Enter your choice: 1
+
+--- ADD TWO NUMBERS ---
+Enter first number: 15
+Enter second number: 25
+Result: 15 + 25 = 40
+
+===STUDENT UTILITY APP===
+1. Add two numbers
+2. Check if a number is EVEN or ODD
+3. Print numbers from 1 to N
+4. Display day of the week
+5. Exit
+Enter your choice: 2
+
+--- CHECK EVEN OR ODD ---
+Enter a number: 7
+The number 7 is ODD
+
+===STUDENT UTILITY APP===
+1. Add two numbers
+2. Check if a number is EVEN or ODD
+3. Print numbers from 1 to N
+4. Display day of the week
+5. Exit
+Enter your choice: 3
+
+--- PRINT NUMBERS FROM 1 TO N ---
+Enter a number (N): 5
+Numbers from 1 to 5:
+1 2 3 4 5
+
+===STUDENT UTILITY APP===
+1. Add two numbers
+2. Check if a number is EVEN or ODD
+3. Print numbers from 1 to N
+4. Display day of the week
+5. Exit
+Enter your choice: 4
+
+--- DAY OF THE WEEK ---
+Enter a number (1-7): 3
+Wednesday
+
+===STUDENT UTILITY APP===
+1. Add two numbers
+2. Check if a number is EVEN or ODD
+3. Print numbers from 1 to N
+4. Display day of the week
+5. Exit
+Enter your choice: 5
+
+Thank you for using the Student Utility App!
+Goodbye!
 ```
 
-```sh
-   gh-pages deploy --dist build
-```
+## 📝 Code Structure
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+The application is organized into the following methods:
 
-<!-- AUTHORS -->
+- `main()` - Entry point, contains the main program loop
+- `displayMenu()` - Shows menu options and captures user choice
+- `addTwoNumbers()` - Adds two integers
+- `checkEvenOdd()` - Checks if a number is even or odd
+- `printNumbers()` - Prints numbers from 1 to N
+- `dayOfTheWeek()` - Displays day name based on number
+- `exitApp()` - Displays exit message
 
-## 👥 Authors <a name="authors"></a>
+## 👤 Author
 
-👤 **oluwatobi-fasasi**
+**Oluwatobi Fasasi**
 
 - GitHub: [@oluwatobi-fasasi](https://github.com/oluwatobi-fasasi)
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## 🔭 Future Enhancements
 
-<!-- FUTURE FEATURES -->
+- [ ] Add input validation for non-integer inputs
+- [ ] Add more mathematical operations (subtraction, multiplication, division)
+- [ ] Implement a calculator mode
+- [ ] Add file I/O operations
+- [ ] Create a GUI version using JavaFX or Swing
 
-## 🔭 Future Features <a name="future-features"></a>
-
-- [ ] **Search and filter by region**
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- CONTRIBUTING -->
-
-## 🤝 Contributing <a name="contributing"></a>
+## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
 
-Feel free to check the [issues page](https://github.com/RileyManda/Air-quality/issues).
+Feel free to check the [issues page](https://github.com/oluwatobi-fasasi/java-week1-student-utility-app/issues).
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## ⭐️ Show Your Support
 
-## <b>Show your support 🌟</b><a name="support"></a>
+Give a ⭐️ if you like this project!
 
-Thank you for taking the time to explore this project! Your support means a lot to me. If you find my project valuable and would like to contribute, here is one way you can support me:
+## 📝 License
 
-- <b>Star the project ⭐️</b>: Show your appreciation by starring this GitHub repository. It helps increase visibility and lets others know that the project is well-received.
+This project is [MIT](LICENSE) licensed.
 
-- <b>Fork the project 🍴 🎣</b>: If you're interested in making improvements or adding new features, feel free to fork the project. You can work on your own version and even submit pull requests to suggest changes.
+---
 
-- <b>Share with others 🗺️</b>: Spread the word about this project. Share it on social media, mention it in relevant forums or communities, or recommend it to colleagues and friends who might find it useful.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- ACKNOWLEDGEMENTS -->
-
-## 🙏 Acknowledgments <a name="acknowledgements"></a>
-
-I would like to express my sincere gratitude to [Microverse](https://github.com/microverseinc), the dedicated reviewers, and collaborators. Your unwavering support, feedback, and collaborative efforts have played an immense role in making this journey a resounding success. I am truly grateful for your contributions and for being an integral part of my achievements.
-I would like to also send out special thanks to [Nelson Sakwa
-](<https://www.behance.net/gallery/31579789/Ballhead-App-(Free-PSDs)>) for the original Ux design that inspired this project.
-Thank you for your continued support.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- FAQ (optional) -->
-
-## ❓ FAQ <a name="faq"></a>
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- ATTRIBUTION -->
-
-## 👥 Attribution <a name="attribution"></a>
-
-- This project is based on the Original design by: [Nelson Sakwa
-  ](<https://www.behance.net/gallery/31579789/Ballhead-App-(Free-PSDs)>)
-- Original logo design from: [Svgrepo](https://www.svgrepo.com/)
-
-<!-- LICENSE -->
-
-## 📝 License <a name="license"></a>
-
-[MIT License](https://github.com/oluwatobi-fasasi/canada-covid19-records/blob/day-1/LICENSE)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+**Note:** This project was created as part of Week 1 coding assignment to demonstrate understanding of Java fundamentals including Git workflow, variables, operators, decision making, loops, and methods.
